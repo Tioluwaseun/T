@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timtech Limited | Elite Cloud Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="Images/Favicon.ico" type="image/x-icon">
+    <style>
+        :root {
+            --violet: #8b5cf6;
+            --dark-blue: #1e1b4b;
+            --pink: #ec4899;
+            --black: #020617;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--black);
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .glass {
+            background: rgba(30, 27, 75, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(236, 72, 153, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, var(--violet), var(--pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.4);
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .hero-mesh {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(139, 92, 246, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.15) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        .service-card, .portfolio-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .service-card:hover, .portfolio-card:hover {
+            border-color: var(--pink);
+            background: rgba(139, 92, 246, 0.1);
+        }
+
+        /* Animated Grid Background */
+        .grid-bg {
+            background-image: linear-gradient(rgba(139, 92, 246, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(139, 92, 246, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        nav a {
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--pink);
+        }
+    </style>
+</head>
+<body class="grid-bg">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center glass rounded-full px-8 py-3 border border-white/10">
+            <div class="text-2xl font-extrabold tracking-tighter flex items-center gap-2">
+                <span class="w-8 h-8 bg-gradient-to-br from-violet-500 to-pink-500 rounded-lg"></span>
+                TIMTECH <span class="text-pink-500">.</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-sm uppercase tracking-widest">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="https://wa.me/2348101391877" target="_blank" class="bg-gradient-to-r from-violet-600 to-pink-600 px-6 py-2 rounded-full text-sm font-bold glow-hover text-white">
+                GET A QUOTE
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20">
+        <div class="hero-mesh"></div>
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-block px-4 py-1 rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-400 text-xs font-bold tracking-widest uppercase">
+                    Next-Gen Infrastructure Partner
+                </div>
+                <h1 class="text-6xl md:text-8xl font-extrabold leading-tight">
+                    Resilient <br>
+                    <span class="gradient-text">Cloud Systems.</span>
+                </h1>
+                <p class="text-gray-400 text-lg max-w-lg leading-relaxed">
+                    Timtech Limited builds the engine of the modern economy. We provide mission-critical cloud architecture, AI intelligence, and cybersecurity for global enterprises.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://wa.me/2348101391877" target="_blank" class="bg-white text-black px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:bg-pink-500 hover:text-white transition-all">
+                        Launch Project <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#portfolio" class="glass px-8 py-4 rounded-xl font-bold border border-white/10 hover:border-violet-500 transition-all flex items-center">
+                        View Portfolio
+                    </a>
+                </div>
+                <div class="flex items-center gap-8 pt-8">
+                    <div class="flex -space-x-4">
+                        <div class="w-12 h-12 rounded-full bg-violet-600 border-2 border-black flex items-center justify-center font-bold">T</div>
+                        <div class="w-12 h-12 rounded-full bg-pink-600 border-2 border-black flex items-center justify-center font-bold">M</div>
+                        <div class="w-12 h-12 rounded-full bg-blue-600 border-2 border-black flex items-center justify-center font-bold">F</div>
+                    </div>
+                    <div class="text-sm">
+                        <p class="font-bold">Powered by 10 Elite Specialists</p>
+                        <p class="text-gray-500">Cloud Architects, SREs, and AI Experts</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative hidden md:block">
+                <div class="float-anim glass p-8 rounded-3xl border border-white/20 relative z-10 overflow-hidden">
+                    <div class="flex justify-between items-center mb-8">
+                        <div class="flex gap-2">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <div class="text-xs text-gray-400 font-mono">system_status: active</div>
+                    </div>
+                    <div class="space-y-4 font-mono text-sm text-violet-300">
+                        <p>> Initializing Cloud_Architect::Malachi</p>
+                        <p>> Security_Sweep::Kaila ... [CLEAN]</p>
+                        <p>> SRE_Uptime::James ... [99.99%]</p>
+                        <p class="text-pink-400 font-bold">> System optimized for $5M+ Revenue scale</p>
+                    </div>
+                    <div class="mt-8 h-32 w-full bg-gradient-to-t from-violet-900/40 to-transparent rounded-lg border-b-2 border-pink-500 flex items-end p-4">
+                        <div class="w-full flex justify-between items-end gap-1">
+                            <div class="w-4 bg-pink-500 h-1/2"></div>
+                            <div class="w-4 bg-violet-500 h-3/4"></div>
+                            <div class="w-4 bg-pink-500 h-2/3"></div>
+                            <div class="w-4 bg-violet-500 h-full"></div>
+                            <div class="w-4 bg-pink-500 h-1/2"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Background decorative shapes -->
+                <div class="absolute -top-20 -right-20 w-64 h-64 bg-pink-600/20 blur-[120px] rounded-full"></div>
+                <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-violet-600/20 blur-[120px] rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 bg-slate-950/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20 space-y-4">
+                <h2 class="text-4xl md:text-5xl font-bold">Our Service <span class="gradient-text">Menu</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">High-margin digital solutions delivered by our specialized 10-person elite squad.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card glass p-10 rounded-3xl border border-white/5 space-y-6">
+                    <div class="w-14 h-14 bg-violet-500/20 rounded-2xl flex items-center justify-center text-violet-400 text-2xl">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold">Cloud Migration</h3>
+                    <p class="text-gray-400 leading-relaxed">Modernizing legacy infrastructure into high-performance AWS/Azure environments with zero downtime.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fa-solid fa-check text-pink-500 mr-2"></i> Legacy Refactoring</li>
+                        <li><i class="fa-solid fa-check text-pink-500 mr-2"></i> Auto-scaling Setup</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card glass p-10 rounded-3xl border border-white/5 space-y-6">
+                    <div class="w-14 h-14 bg-pink-500/20 rounded-2xl flex items-center justify-center text-pink-400 text-2xl">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold">AI Data Intelligence</h3>
+                    <p class="text-gray-400 leading-relaxed">Building predictive models that turn your raw user data into actionable revenue-driving insights.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fa-solid fa-check text-pink-500 mr-2"></i> Custom LLM Training</li>
+                        <li><i class="fa-solid fa-check text-pink-500 mr-2"></i> Churn Prediction</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card glass p-10 rounded-3xl border border-white/5 space-y-6">
+                    <div class="w-14 h-14 bg-blue-500/20 rounded-2xl flex items-center justify-center text-blue-400 text-2xl">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold">CyberShield Ops</h3>
+                    <p class="text-gray-400 leading-relaxed">24/7 security monitoring and penetration testing to protect your most sensitive enterprise data.</p>
+                    <ul class="text-sm text-gray-500 space-y-2">
+                        <li><i class="fa-solid fa-check text-pink-500 mr-2"></i> HIPAA/GDPR Compliance</li>
+                        <li><i class="fa-solid fa-check text-pink-500 mr-2"></i> Real-time Monitoring</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+                <div class="max-w-2xl space-y-4">
+                    <h2 class="text-4xl md:text-5xl font-bold">Selected <span class="gradient-text">Case Studies</span></h2>
+                    <p class="text-gray-400 italic">Proof of high-impact technical delivery for global organizations.</p>
+                </div>
+                <div class="flex gap-4">
+                    <div class="p-4 glass rounded-2xl text-center min-w-[120px]">
+                        <p class="text-2xl font-bold text-violet-400">100+</p>
+                        <p class="text-[10px] uppercase tracking-tighter text-gray-500">Deployments</p>
+                    </div>
+                    <div class="p-4 glass rounded-2xl text-center min-w-[120px]">
+                        <p class="text-2xl font-bold text-pink-400">0</p>
+                        <p class="text-[10px] uppercase tracking-tighter text-gray-500">Data Breaches</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1: Fintech Infrastructure -->
+                <div class="portfolio-card glass rounded-[2.5rem] overflow-hidden border border-white/5 group">
+                    <div class="h-48 bg-gradient-to-br from-violet-900/40 to-black flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-building-columns text-6xl text-violet-500/20 group-hover:scale-110 transition-transform"></i>
+                        <div class="absolute top-4 left-4 bg-violet-600/20 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border border-violet-500/30">Infrastructure</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h4 class="text-xl font-bold">Zenith Global Fintech</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">Architected a multi-region AWS setup handling $2M+ daily transactions with automated disaster recovery.</p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">Kubernetes</span>
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">Terraform</span>
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">AWS SQS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: AI E-commerce -->
+                <div class="portfolio-card glass rounded-[2.5rem] overflow-hidden border border-white/5 group">
+                    <div class="h-48 bg-gradient-to-br from-pink-900/40 to-black flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-cart-shopping text-6xl text-pink-500/20 group-hover:scale-110 transition-transform"></i>
+                        <div class="absolute top-4 left-4 bg-pink-600/20 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border border-pink-500/30">Intelligence</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h4 class="text-xl font-bold">Luxe Retail AI</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">Developed a custom recommendation engine that increased average order value (AOV) by 32% within 90 days.</p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">PyTorch</span>
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">BigQuery</span>
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Cyber Hardening -->
+                <div class="portfolio-card glass rounded-[2.5rem] overflow-hidden border border-white/5 group">
+                    <div class="h-48 bg-gradient-to-br from-blue-900/40 to-black flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-vault text-6xl text-blue-500/20 group-hover:scale-110 transition-transform"></i>
+                        <div class="absolute top-4 left-4 bg-blue-600/20 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border border-blue-500/30">Security</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h4 class="text-xl font-bold">HealthCore Data Vault</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">Secured patient records for a healthcare provider, achieving 100% HIPAA compliance and blocking 5k+ weekly attacks.</p>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">Pen-Testing</span>
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">IAM</span>
+                            <span class="text-[10px] bg-white/5 px-2 py-1 rounded text-gray-400">CloudTrail</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-32 bg-slate-950/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20 space-y-4">
+                <h2 class="text-4xl md:text-5xl font-bold">Engagement <span class="gradient-text">Models</span></h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Flexible plans designed for scaling startups to global corporations.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Foundation -->
+                <div class="glass p-8 rounded-[2rem] border border-white/10 flex flex-col hover:border-violet-500/50 transition-all">
+                    <h3 class="text-xl font-bold text-gray-300">Foundation</h3>
+                    <div class="mt-4 mb-8">
+                        <span class="text-4xl font-extrabold">$15,000</span>
+                        <span class="text-gray-500 text-sm">/mo</span>
+                    </div>
+                    <ul class="space-y-4 mb-12 flex-grow">
+                        <li class="flex items-center gap-3 text-sm text-gray-400"><i class="fa-solid fa-circle-check text-violet-500"></i> Basic Cloud Ops</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-400"><i class="fa-solid fa-circle-check text-violet-500"></i> Security Monitoring</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-400"><i class="fa-solid fa-circle-check text-violet-500"></i> Monthly Data Report</li>
+                    </ul>
+                    <a href="https://wa.me/2348101391877" target="_blank" class="w-full py-4 glass border border-white/20 rounded-xl text-center font-bold hover:bg-white hover:text-black transition-all">Start Foundation</a>
+                </div>
+                <!-- Elite Resilience -->
+                <div class="glass p-8 rounded-[2rem] border-2 border-pink-500 flex flex-col relative transform scale-105 shadow-2xl">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-pink-500 px-4 py-1 rounded-full text-xs font-bold uppercase">Most Popular</div>
+                    <h3 class="text-xl font-bold text-white">Elite Resilience</h3>
+                    <div class="mt-4 mb-8">
+                        <span class="text-4xl font-extrabold">$35,000</span>
+                        <span class="text-gray-500 text-sm">/mo</span>
+                    </div>
+                    <ul class="space-y-4 mb-12 flex-grow">
+                        <li class="flex items-center gap-3 text-sm text-gray-300"><i class="fa-solid fa-circle-check text-pink-500"></i> 99.99% Uptime SLA</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300"><i class="fa-solid fa-circle-check text-pink-500"></i> Real-time AI Dashboards</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300"><i class="fa-solid fa-circle-check text-pink-500"></i> DevOps Automation</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300"><i class="fa-solid fa-circle-check text-pink-500"></i> Priority Support</li>
+                    </ul>
+                    <a href="https://wa.me/2348101391877" target="_blank" class="w-full py-4 bg-pink-500 rounded-xl text-center font-bold hover:bg-pink-600 transition-all">Scale with Elite</a>
+                </div>
+                <!-- Command Center -->
+                <div class="glass p-8 rounded-[2rem] border border-white/10 flex flex-col hover:border-violet-500/50 transition-all">
+                    <h3 class="text-xl font-bold text-gray-300">Command Center</h3>
+                    <div class="mt-4 mb-8">
+                        <span class="text-4xl font-extrabold">$65,000+</span>
+                        <span class="text-gray-500 text-sm">/mo</span>
+                    </div>
+                    <ul class="space-y-4 mb-12 flex-grow">
+                        <li class="flex items-center gap-3 text-sm text-gray-400"><i class="fa-solid fa-circle-check text-violet-500"></i> Dedicated Full-stack Team</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-400"><i class="fa-solid fa-circle-check text-violet-500"></i> 24/7 SOC (Security Ops)</li>
+                        <li class="flex items-center gap-3 text-sm text-gray-400"><i class="fa-solid fa-circle-check text-violet-500"></i> Custom AI Model Training</li>
+                    </ul>
+                    <a href="https://wa.me/2348101391877" target="_blank" class="w-full py-4 glass border border-white/20 rounded-xl text-center font-bold hover:bg-white hover:text-black transition-all">Custom Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack / Experience -->
+    <section id="expertise" class="py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="glass p-12 rounded-[3rem] border border-white/10 flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 space-y-6">
+                    <h2 class="text-4xl font-extrabold tracking-tight">Enterprise-Grade <br> <span class="gradient-text">Reliability.</span></h2>
+                    <p class="text-gray-400">Our 10 specialists manage a complex ecosystem of tech to ensure your company hits that $5,000,000 annual income target through efficiency.</p>
+                    
+                    <div class="grid grid-cols-2 gap-4 pt-4">
+                        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                            <p class="text-pink-500 font-bold text-2xl">99.99%</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Uptime Guarantee</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                            <p class="text-violet-500 font-bold text-2xl">$1.6M</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-widest">Expert Payroll</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-3 gap-4">
+                    <div class="h-24 glass rounded-2xl flex items-center justify-center text-3xl hover:text-violet-400 transition-colors"><i class="fa-brands fa-aws"></i></div>
+                    <div class="h-24 glass rounded-2xl flex items-center justify-center text-3xl hover:text-pink-400 transition-colors"><i class="fa-brands fa-docker"></i></div>
+                    <div class="h-24 glass rounded-2xl flex items-center justify-center text-3xl hover:text-blue-400 transition-colors"><i class="fa-brands fa-python"></i></div>
+                    <div class="h-24 glass rounded-2xl flex items-center justify-center text-3xl hover:text-violet-400 transition-colors"><i class="fa-brands fa-java"></i></div>
+                    <div class="h-24 glass rounded-2xl flex items-center justify-center text-3xl hover:text-pink-400 transition-colors"><i class="fa-brands fa-js"></i></div>
+                    <div class="h-24 glass rounded-2xl flex items-center justify-center text-3xl hover:text-blue-400 transition-colors"><i class="fa-brands fa-node-js"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-6 text-center space-y-8">
+            <h2 class="text-4xl font-bold italic">Ready to Scale?</h2>
+            <p class="text-gray-400">Join the elite enterprises powered by Timtech Limited.</p>
+            <a href="https://wa.me/2348101391877" target="_blank" class="inline-block bg-gradient-to-r from-violet-600 to-pink-600 px-12 py-5 rounded-full font-extrabold text-xl shadow-2xl glow-hover text-white decoration-none">
+                BOOK A DISCOVERY CALL
+            </a>
+            <div class="pt-20 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500 gap-4">
+                <p>© 2025 Timtech Limited. All rights reserved.</p>
+                <div class="flex gap-8">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Security Audit</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Interactive Scroll Effects
+        document.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('px-2', 'py-2');
+            } else {
+                nav.classList.remove('px-2', 'py-2');
+            }
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if(this.getAttribute('href').startsWith('#')) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
